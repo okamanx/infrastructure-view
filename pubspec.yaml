@@ -1,0 +1,59 @@
+name: infrastructure_view
+description: A 3D land parcel visualization and investment app
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  
+  # State Management
+  provider: ^6.1.1
+  riverpod: ^2.4.9
+  
+  # Maps & GIS
+  flutter_map: ^6.1.0
+  latlong2: ^0.9.1
+  mapbox_gl: ^0.16.0  # For 3D map support
+  maplibre_gl: ^0.16.0  # Free 3D maps alternative
+  
+  # Backend
+  supabase_flutter: ^2.0.0
+  http: ^1.1.0
+  
+  # GeoJSON & Spatial
+  # Note: GeoJSON parsing handled manually in models
+  geolocator: ^10.1.0
+  geocoding: ^2.1.1
+  
+  # UI
+  cupertino_icons: ^1.0.6
+  google_fonts: ^5.1.0
+  flutter_svg: ^2.0.9
+  cached_network_image: ^3.3.0
+  
+  # Utils
+  intl: ^0.18.1
+  uuid: ^4.2.1
+  shared_preferences: ^2.2.2
+  equatable: ^2.0.5
+  
+  # Web Scraping
+  html: ^0.15.4
+  dio: ^5.4.0  # Better HTTP client for scraping
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
+  
+  assets:
+    - assets/images/
+    - assets/icons/
+
